@@ -29,3 +29,10 @@ cmake --build .
 !warning for debugging:
 cmake -DCMAKE_BUILD_TYPE=Debug ..
 make
+
+
+
+https://youtu.be/FavU_QaY9wA?si=bTq4T-XB-_khVMr6
+calculus
+
+permutation and combination
